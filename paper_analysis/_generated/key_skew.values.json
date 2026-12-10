@@ -1,0 +1,43 @@
+{
+  "complete": {
+    "n": 491,
+    "count": {
+      "A": 59,
+      "B": 216,
+      "C": 122,
+      "D": 94
+    },
+    "share": {
+      "A": 12.0,
+      "B": 44.0,
+      "C": 24.8,
+      "D": 19.1
+    },
+    "always_best_letter": "B",
+    "always_best_pct": 44.0
+  },
+  "shuffled": {
+    "n": 491,
+    "count": {
+      "A": 124,
+      "B": 118,
+      "C": 137,
+      "D": 112
+    },
+    "share": {
+      "A": 25.3,
+      "B": 24.0,
+      "C": 27.9,
+      "D": 22.8
+    },
+    "always_best_letter": "C",
+    "always_best_pct": 27.9
+  },
+  "_generator": "paper_analysis/key_skew.py",
+  "_source": [
+    "data/closed_ended.parquet",
+    "data/closed_ended_shuffled.parquet"
+  ],
+  "_note": "dataset-derived (answer key), not model outputs",
+  "_generated_utc": "2026-07-25T19:22:18+00:00"
+}

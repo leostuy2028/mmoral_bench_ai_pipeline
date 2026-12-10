@@ -1,0 +1,52 @@
+{
+  "closed": {
+    "total": 491,
+    "KEEP": 413,
+    "REPAIR": 0,
+    "FLAG": 71,
+    "SPATIAL": 0,
+    "MALFORMED": 0,
+    "SEPARATE": 0,
+    "DROP": 7,
+    "detail": {
+      "coord_in_question": 7,
+      "ambiguous_codes": 32,
+      "bone_loss_items": 39
+    },
+    "note": "every KEEP/FLAG item is additionally re-keyed onto the position-balanced key (\u00a75.3)"
+  },
+  "open": {
+    "total": 578,
+    "KEEP": 341,
+    "REPAIR": 82,
+    "FLAG": 29,
+    "SPATIAL": 6,
+    "MALFORMED": 13,
+    "SEPARATE": 107,
+    "DROP": 0,
+    "detail": {
+      "coord_reference": 101,
+      "bone_loss_reference": 87,
+      "vague": 111,
+      "hand_overrides": {
+        "444": "KEEP",
+        "378": "KEEP",
+        "124": "REPAIR",
+        "485": "REPAIR"
+      }
+    },
+    "concreteness": {
+      "Concrete": 287,
+      "Broad": 180,
+      "Vague": 111
+    },
+    "concrete_and_clean": 190,
+    "concrete_but_coordinate_reference": 78
+  },
+  "_generator": "paper_analysis/corrected_benchmark.py",
+  "_generated_utc": "2026-07-25T19:22:11+00:00",
+  "_source": [
+    "data/closed_ended.parquet",
+    "data/open_ended.parquet"
+  ]
+}

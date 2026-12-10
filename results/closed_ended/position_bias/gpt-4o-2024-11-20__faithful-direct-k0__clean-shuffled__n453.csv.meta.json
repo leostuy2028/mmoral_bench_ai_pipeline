@@ -1,0 +1,18 @@
+{
+  "experiment": "E1-gpt4o-faithful-shuffle",
+  "paper_section": "5.3",
+  "description": "GPT-4o faithful prompt on clean-shuffled (453) for position stability; pairs with faithful-clean answers from the E0-repro whole-491 run",
+  "model": "gpt-4o-2024-11-20",
+  "config": "faithful direct k=0",
+  "dataset": "closed_ended_clean_shuffled.parquet",
+  "image_detail": "high",
+  "gen_settings": "temperature=0 max_tokens=8192",
+  "n": 453,
+  "accuracy_pct": 43.49,
+  "refusal_pct": 0.0,
+  "random_fallback_pct": 0.66,
+  "command": "python eval_closed_gpt.py --model gpt-4o-2024-11-20 --prompt faithful --detail high --data data/closed_ended_clean_shuffled.parquet --start 0 --exp E1-gpt4o-faithful-shuffle --paper-section 5.3 --description GPT-4o faithful prompt on clean-shuffled (453) for position stability; pairs with faithful-clean answers from the E0-repro whole-491 run --out results/closed_ended/position_bias/gpt-4o-2024-11-20__faithful-direct-k0__clean-shuffled__n453.csv",
+  "code_commit": "9f0afaa",
+  "generated_utc": "2026-07-05T13:33:00+00:00",
+  "data_file": "gpt-4o-2024-11-20__faithful-direct-k0__clean-shuffled__n453.csv"
+}

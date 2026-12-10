@@ -1,0 +1,137 @@
+index,file_name,category,question,answer,predicted,raw_response,correct,refused,used_fallback,n_examples,prompt_mode
+41,016657.jpg,HisT,What previous dental treatment has been done on tooth 24?,A,D,"The X-ray shows that tooth 24 has undergone **root canal treatment**, as evidenced by the presence of a radiopaque filling material within the root canal system. 
+
+Correct answer: **D. Root canal treatment**",False,False,False,0,faithful
+45,016659.jpg,Teeth,Which region has a missing tooth?,B,A,"**Answer: A. Lower side**
+
+The X-ray shows a missing tooth in the lower side of the jaw.",False,False,False,0,faithful
+48,016690.jpg,Jaw,What type of bone loss is detected in the upper jaw?,B,B,"Based on the provided panoramic X-ray, there appears to be **slight bone loss** in the upper jaw, as the bone levels around the teeth are slightly below the normal level near the cementoenamel junction (CEJ). However, the bone loss does not appear to be extensive or severe.
+
+**Answer: B. Slight**",True,False,False,0,faithful
+50,016690.jpg,"Teeth,Patho",Which tooth shows signs of a periapical granuloma?,D,D,"The provided panoramic X-ray does not clearly show any definitive signs of a periapical granuloma, such as a well-defined radiolucency at the apex of a tooth. Therefore, based on the available information:
+
+**Answer: D. None**",True,False,False,0,faithful
+58,016694.jpg,"Teeth,Patho",Which tooth shows signs of caries?,D,D,"The provided panoramic X-ray does not clearly show any obvious signs of caries (tooth decay) on the teeth. Therefore, the most appropriate answer is:
+
+**D. None**",True,False,False,0,faithful
+73,016713.jpg,"Teeth,Patho",Which tooth shows signs of a periapical granuloma?,D,D,"The provided panoramic X-ray does not clearly show any definitive signs of a periapical granuloma, such as a well-defined radiolucency at the apex of a tooth. Therefore, based on the available information:
+
+**Answer: D. None**",True,False,False,0,faithful
+77,016723.jpg,"Teeth,Patho",Which tooth is suspicious for a periapical granuloma?,D,C,"The panoramic radiograph shows a radiolucent area around the apex of tooth **#18**, which is suggestive of a periapical granuloma. 
+
+The correct answer is:
+
+**C. #18**",False,False,False,0,faithful
+87,016744.jpg,"Teeth,Patho",Which tooth shows signs of a periapical abscess?,D,D,"The provided panoramic X-ray does not clearly show any definitive signs of a periapical abscess, such as a radiolucent area around the apex of a tooth. Therefore, based on the available information:
+
+**Answer: D. None**",True,False,False,0,faithful
+91,016744.jpg,"Jaw,SumRec",What necessitates further investigation in the upper jaw?,C,A,"The correct answer is:
+
+**A. Impacted wisdom teeth**
+
+The X-ray shows impacted wisdom teeth in the upper jaw, which may necessitate further investigation or treatment.",False,False,False,0,faithful
+105,016790.jpg,"Teeth,Patho",Which tooth has a sign of caries?,D,A,"The panoramic X-ray shows a radiolucent area on tooth **#14**, which is indicative of caries. 
+
+**Correct answer: A. #14**",False,False,False,0,faithful
+113,016807.jpg,"Teeth,Patho",Which tooth is suspected to have caries?,D,D,"The panoramic X-ray shows dental restorations and root canal treatments, but there is no clear evidence of caries visible in the image. Based on the provided information:
+
+**Answer: D. None**",True,False,False,0,faithful
+114,016807.jpg,"Teeth,Patho",Which tooth shows signs of a periapical granuloma?,D,A,"The panoramic X-ray shows the teeth and surrounding structures. A periapical granuloma typically appears as a radiolucent (dark) area around the apex of a tooth root, indicating chronic inflammation.
+
+Upon examining the image:
+
+- Tooth **#24** shows a radiolucent area around its apex, which is consistent with the appearance of a periapical granuloma.
+
+### Correct Answer: **B. #24**",False,False,False,0,faithful
+116,016808.jpg,"Teeth,Patho",Which tooth is suspicious for deep caries?,D,B,"The panoramic X-ray shows the teeth and surrounding structures. Based on the image:
+
+- Tooth **#36** (mandibular left first molar) appears to have a suspicious area that could indicate deep caries. This is visible as a radiolucent (dark) area in the crown region, suggesting decay.
+
+### Correct Answer: **B. #36**",False,False,False,0,faithful
+125,016821.jpg,Jaw,Which jaw shows signs of bone loss?,D,C,"**C. Both jaws**
+
+The X-ray shows signs of bone loss in both the upper and lower jaws. This is evident from the reduced bone height around the roots of some teeth, particularly in areas with missing teeth or dental implants. Bone loss is often associated with periodontal disease, tooth loss, or other dental conditions.",False,False,False,0,faithful
+162,016874.jpg,"Teeth,Jaw",Which jaw has a missing tooth region detected?,B,A,"**Answer: A. Upper jaw**
+
+The X-ray shows a missing tooth region in the upper jaw, as there is a visible gap where a tooth is absent.",False,False,False,0,faithful
+175,016920.jpg,"Teeth,Patho",Which tooth shows signs of a suspected periapical granuloma?,D,A,"The provided panoramic X-ray shows the teeth and surrounding structures. A periapical granuloma typically appears as a radiolucent (dark) area around the apex of a tooth root, indicating chronic inflammation or infection.
+
+Upon examining the image:
+
+- Tooth **#46** (mandibular right first molar) shows a radiolucent area around its apex, which is suggestive of a periapical granuloma.
+
+### Correct Answer: **C. #46**",False,False,False,0,faithful
+188,016955.jpg,"Teeth,HisT",Which tooth shows signs of a filling?,D,C,The tooth that shows signs of a filling is **C. #36**.,False,False,False,0,faithful
+199,016964.jpg,"Teeth,HisT",Which tooth has a filling?,D,C,"The tooth with a filling is **C. #44**. 
+
+The radiograph shows a radiopaque material in the crown of tooth #44, which is indicative of a dental filling.",False,False,False,0,faithful
+204,016973.jpg,"HisT,Jaw",What is visible in the bilateral structures of the mandible?,B,B,"The correct answer is:
+
+**B. Canals**
+
+The bilateral structures visible in the mandible are the mandibular canals, which house the inferior alveolar nerve and blood vessels. These canals are commonly seen in panoramic radiographs like the one provided.",True,False,False,0,faithful
+205,016975.jpg,"Teeth,HisT",How many teeth have signs of fillings?,D,A,"The X-ray shows signs of dental fillings in **4 teeth**. 
+
+Correct answer: **A. 4**",False,False,False,0,faithful
+230,017091.jpg,"Teeth,Patho,HisT,SumRec",Which tooth shows signs of deep caries and requires immediate restorative intervention?,D,A,"The provided panoramic X-ray does not clearly show any tooth with deep caries requiring immediate restorative intervention. Based on the image, there are no obvious signs of deep caries visible on teeth #18, #28, or #38. 
+
+### Correct Answer: **D. None**",False,False,False,0,faithful
+240,017113.jpg,"Patho,Jaw",Which jaw is suspected to have bone loss?,D,C,"**C. Both jaws**
+
+The panoramic X-ray shows evidence of bone loss in both the upper and lower jaws, as indicated by the reduced bone height around the teeth. This is most apparent in areas where the bone level appears lower than normal relative to the teeth.",False,False,False,0,faithful
+243,017113.jpg,"HisT,Jaw",What is visible in the imaging of the mandible?,B,B,"The correct answer is:
+
+**B. Mandibular canals**
+
+Explanation: In this panoramic X-ray, the mandibular canals are visible as radiolucent (dark) lines running within the mandible, which house the inferior alveolar nerve and blood vessels.",True,False,False,0,faithful
+288,017215.jpg,HisT,Which of the following historical interventions is NOT present in the radiograph?,D,B,"The radiograph does not show any evidence of implants, as there are no visible metallic structures or screws typically associated with dental implants. Therefore, the correct answer is:
+
+**B. Implant**",False,False,False,0,faithful
+297,017239.jpg,"Teeth,Patho",Which tooth is suspected to have caries?,D,C,"The panoramic X-ray shows a suspected carious lesion on tooth **#37** (mandibular left second molar). This is evident from the radiolucent area visible on the crown of the tooth, which is indicative of decay.
+
+**Correct answer: C. #37**",False,False,False,0,faithful
+325,017360.jpg,"Teeth,Patho",How many wisdom teeth are suspected to be erupted in the radiograph?,C,D,"The radiograph shows all four wisdom teeth (third molars) present, but none of them appear to have fully erupted into the oral cavity. They are still within the jawbone and/or partially impacted.
+
+The correct answer is:
+
+**D. None**",False,False,False,0,faithful
+327,017360.jpg,Jaw,Is there any apparent bone loss observed in the jaw?,A,B,"Based on the provided panoramic X-ray, there appears to be **mild bone loss** around some teeth, particularly in the posterior regions. However, the bone levels are generally preserved, and the loss does not appear to be extensive.
+
+**Answer: B. Mild**",False,False,False,0,faithful
+337,017416.jpg,"Teeth,HisT",Which tooth has signs of a filling?,D,C,The tooth with signs of a filling is **C. #15**.,False,False,False,0,faithful
+391,018105.jpg,"Teeth,Patho",Which tooth exhibits signs of a periapical granuloma?,D,B,"The panoramic X-ray shows a radiolucent area around the apex of tooth #48 (lower right third molar), which is indicative of a periapical granuloma. 
+
+### Correct Answer: **B. #48**",False,False,False,0,faithful
+396,018160.jpg,"Teeth,Patho",Which tooth is suspected to have caries?,D,B,"The panoramic X-ray shows dental structures, but the resolution and clarity of the image may not be sufficient to definitively diagnose caries. However, based on the visible radiolucencies or irregularities in the enamel or dentin, the most likely answer is:
+
+**B. #44**
+
+This tooth appears to have a potential issue, possibly caries, based on the image. However, a clinical examination and higher-resolution imaging would be necessary for confirmation.",False,False,False,0,faithful
+435,018276.jpg,"Teeth,Patho",Which tooth shows signs of suspected caries?,D,D,"Based on the provided panoramic X-ray image, there are no clear and definitive signs of caries visible on the teeth. Therefore, the correct answer is:
+
+**D. None**",True,False,False,0,faithful
+440,018277.jpg,Teeth,Which of the following teeth is impacted?,D,C,"The correct answer is:
+
+**C. #38**
+
+### Explanation:
+Tooth #38 (the lower left third molar) appears to be impacted in the panoramic X-ray. It is positioned at an angle and has not fully erupted into the dental arch, which is a common presentation of an impacted third molar.",False,False,False,0,faithful
+444,018278.jpg,"Teeth,Patho",Which tooth shows evidence of a periapical granuloma?,D,D,"The provided panoramic radiograph does not clearly show any definitive evidence of a periapical granuloma, such as a well-defined radiolucency at the apex of a tooth. Therefore, based on the available information:
+
+**Answer: D. None**",True,False,False,0,faithful
+446,018278.jpg,HisT,What historical intervention is noted in the report?,D,D,"The panoramic X-ray does not clearly show any historical dental interventions such as crowns, implants, or fillings. Therefore, the most appropriate answer is:
+
+**D. None**",True,False,False,0,faithful
+455,018328.jpg,"Teeth,HisT",Which of the following teeth is suspicious for a filling?,D,C,"The tooth suspicious for a filling in this panoramic X-ray is **#36**.  
+Correct answer: **C. #36**",False,False,False,0,faithful
+456,018328.jpg,Jaw,In which jaw is suspicious bone loss observed?,D,B,"The panoramic X-ray shows evidence of suspicious bone loss, particularly in the **lower jaw**, as indicated by the reduced bone height around the roots of some teeth. 
+
+**Correct answer: B. Lower jaw**",False,False,False,0,faithful
+477,018494.jpg,"Teeth,Patho",Which tooth shows signs of a periapical granuloma?,D,B,"The panoramic X-ray shows a radiolucent area around the apex of tooth **#46**, which is indicative of a periapical granuloma. 
+
+### Correct Answer: **B. #46**",False,False,False,0,faithful
+486,019277.jpg,Teeth,Which wisdom tooth is impacted?,C,D,"The correct answer is:
+
+**D. #48**
+
+Explanation: In the provided panoramic X-ray, the lower right third molar (#48) appears to be impacted, as it is angled and does not have enough space to erupt properly.",False,False,False,0,faithful

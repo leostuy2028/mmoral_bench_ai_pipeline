@@ -1,0 +1,46 @@
+.*
+!.gitattributes
+
+# Data parquets ARE committed for provenance/reproducibility (HuggingFace may not persist
+# the source forever). The two large source files (closed_ended, open_ended) are stored via
+# Git LFS (see .gitattributes); the derived clean/shuffled sets go as normal git blobs.
+# The HuggingFace download cache dir (data/OralGPT___mm_oral-opg-bench) stays ignored.
+data/*
+!data/*.parquet
+!data/README.md
+
+__pycache__/
+*.pyc
+*.log
+
+# Results ARE committed on purpose: they come from paid API experiments and must not
+# be regenerated. Keep result files descriptively named (model / config / n).
+# Only exception — never publish quarantined INVALID data (hand-fabricated /
+# coordinate-forced inputs); kept local for audit.
+results/open/DISCARDED_invalid/
+eval_open/predictions.parquet
+
+# Private research notes — must never be published to the public GitHub mirror.
+dental_research/
+RESEARCH_PLAN.md
+*RESEARCH_PLAN*
+results/progress.txt
+
+# transient run artifacts
+results/progress_gpt.txt
+results/closed_ended/reproduction/repro.pid
+
+results/closed_ended/prompt_axis/*.log
+results/closed_ended/prompt_axis/coax.pid
+results/progress_gemini.txt
+results/closed_ended/position_bias/*.log
+results/closed_ended/position_bias/*.pid
+results/progress_claude.txt
+
+# resume checkpoints written beside a scores CSV (identical content, rebuilt on re-run)
+results/open/*.csv.clean
+
+# throwaway smoke-test outputs from harness reorg checks (not ledgered)
+results/_pilot/*smoke*
+data/closed_ended_hard50_shuffled.parquet
+data/closed_ended_e11_sel.parquet

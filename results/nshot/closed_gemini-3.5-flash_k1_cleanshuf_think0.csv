@@ -1,0 +1,179 @@
+index,file_name,category,question,answer,predicted,raw_response,correct,n_examples
+54,016693.jpg,"Teeth,Patho",Which tooth shows signs of a periapical abscess?,D,D,D,True,1
+55,016693.jpg,"Teeth,Patho,SumRec",Which tooth requires monitoring for suspicious caries?,A,A,A,True,1
+56,016693.jpg,"Teeth,Jaw",In which jaw is the missing tooth region detected?,C,C,C,True,1
+57,016694.jpg,"HisT,Jaw",Which structures are visible in the radiograph?,A,A,A,True,1
+59,016694.jpg,Teeth,How many teeth are visualized in the radiograph?,D,D,D,True,1
+60,016694.jpg,"Teeth,Patho",Which tooth has a periapical lesion?,C,A,A,False,1
+61,016694.jpg,Jaw,Is there apparent bone loss in the jaw?,C,B,B,False,1
+62,016708.jpg,"Teeth,HisT",Which tooth shows evidence of a crown restoration and root canal treatment?,D,D,D,True,1
+63,016708.jpg,"Teeth,HisT",Which tooth is described as having an implant restoration?,C,A,A,False,1
+64,016708.jpg,"Teeth,Patho",Which tooth is suspected to have a periapical granuloma?,C,D,D,False,1
+65,016708.jpg,"Patho,Jaw",Which of the following is a finding in the maxillary sinuses?,C,C,C,True,1
+66,016708.jpg,Teeth,How many teeth are visualized in the panoramic radiograph?,D,D,D,True,1
+67,016712.jpg,"Teeth,Jaw",What is the status of bone loss in the jaw according to the report?,A,A,A,True,1
+68,016712.jpg,SumRec,Which of the following is a preventive measure recommended in the report?,B,D,D,False,0
+69,016712.jpg,"HisT,Jaw",Which structures are visible in the radiograph?,C,C,C,True,1
+70,016712.jpg,"Teeth,SumRec",What is the priority concern regarding tooth 37?,B,B,B,True,1
+71,016712.jpg,"Teeth,HisT",Which of the following teeth has a crown restoration with underlying root canal treatment?,D,D,D,True,1
+72,016713.jpg,"Patho,Jaw",Which of the following is NOT a finding in the jaw-specific observations?,C,B,B,False,1
+74,016713.jpg,Teeth,Which of the following wisdom teeth is suspicious for impaction?,A,A,A,True,1
+75,016713.jpg,"Teeth,HisT",Which tooth has a crown restoration?,D,D,D,True,1
+76,016713.jpg,Teeth,How many teeth are visualized in the radiograph?,C,C,C,True,1
+78,016723.jpg,"Teeth,HisT",Which tooth shows signs of root canal treatment?,B,C,C,False,1
+79,016723.jpg,Teeth,How many teeth are visualized in the panoramic radiograph?,D,C,"To determine the total number of visualized teeth, we can count the teeth present in each quadrant of the panoramic radiograph:
+
+* **Maxillary Right (Upper Right - left side of image):** 
+  * Central incisor, lateral incisor, canine, first premolar, second premolar, first molar, second molar, and third molar (with root canal treatment/crown). (8 teeth)
+* **Maxillary Left (Upper Left - right side of image):** 
+  * Central incisor, lateral incisor, canine, first premolar, second premolar, first molar, second molar, and third molar. (8 teeth)
+* **Mandibular Left (Lower Left - right side of image):** 
+  * Central incisor, lateral incisor, canine, first premolar, second premolar, first molar, second molar, and third molar. (8 teeth)
+* **Mandibular Right (Lower Right - left side of image):** 
+  * Central incisor, lateral incisor, canine, first premolar, second premolar, first molar, and second molar. (No third molar is present/erupted in this quadrant). (7 teeth)
+
+**Total Count:** 8 + 8 + 8 + 7 = 31 teeth
+
+C",False,1
+80,016723.jpg,Jaw,What is noted regarding the bone architecture?,C,C,C,True,1
+81,016723.jpg,Jaw,What is observed in the maxillary sinuses?,C,C,C,True,1
+82,016726.jpg,Teeth,Which of the following teeth are impacted wisdom teeth according to the report?,D,D,D,True,1
+83,016726.jpg,"Teeth,Patho",Which tooth is suspicious for deep caries?,C,D,D,False,1
+84,016726.jpg,"Teeth,Jaw",What is the status of bone architecture in the jaw?,D,D,D,True,1
+85,016726.jpg,HisT,What type of dental restoration is found on tooth 25?,C,B,B,False,0
+86,016726.jpg,HisT,Can you identify the dental treatment present on tooth 15?,C,D,D,False,0
+88,016744.jpg,SumRec,What should be monitored for potential complications?,B,B,B,True,0
+89,016744.jpg,Jaw,In which jaw is there evidence of bone loss?,A,A,A,True,1
+90,016744.jpg,Teeth,How many teeth were visualized in the panoramic radiograph?,D,C,C,False,1
+92,016769.jpg,"Teeth,HisT",Which of the following teeth has signs of a root canal treatment?,D,D,D,True,1
+93,016769.jpg,Teeth,Which of the following teeth is identified as a wisdom tooth?,B,B,B,True,1
+94,016769.jpg,Teeth,How many teeth were visualized in the panoramic radiograph?,C,C,C,True,1
+95,016769.jpg,Jaw,What is the radiographic feature of the maxillary sinus?,B,B,B,True,1
+96,016783.jpg,Teeth,How many teeth are visualized in the panoramic radiograph?,C,D,"To find the number of teeth visualized in the panoramic radiograph, we can count them by quadrants:
+
+1. **Maxillary Right (Upper Right):** 
+   - There is a wisdom tooth (third molar) present and erupted.
+   - Counting from the third molar to the central incisor: 8 teeth (teeth #1 to #8).
+
+2. **Maxillary Left (Upper Left):** 
+   - There is also a third molar present.
+   - Counting from the central incisor to the third molar: 8 teeth (teeth #9 to #16).
+   - *Total Maxillary Teeth = 16*
+
+3. **Mandibular Left (Lower Left):** 
+   - There is an impacted/semi-erupted third molar at the end of the arch, followed by 2 molars, 2 premolars, 1 canine, 1 lateral incisor, and 1 central incisor.
+   - Counting from the central incisor to the third molar: 8 teeth (teeth #17 to #24).
+
+4. **Mandibular Right (Lower Right):** 
+   - In this quadrant, there is a 3-unit bridge (replaces one missing tooth, with two abutments serving as the supports). 
+   - Specifically: there is a canine, first premolar, second premolar (under the bridge), a missing first molar (pontic of the bridge), and a second molar (abutment of the bridge). The third molar is missing.
+   - Counting the actual, distinct visualized natural teeth in this quadrant: central incisor, lateral incisor, canine, first premolar, second premolar, and second molar (6 teeth visualized).
+   - *Total Mandibular Teeth = 8 (left) + 6 (right) = 14*
+
+5. **Grand Total:** 16 (upper) + 14 (lower) = 30 visualized teeth.
+
+**D**",False,1
+97,016783.jpg,Teeth,What is the status of the wisdom teeth in the radiograph?,D,C,C,False,1
+98,016783.jpg,Jaw,Is there any apparent bone loss in the radiograph?,D,D,D,True,1
+99,016783.jpg,"HisT,Jaw",What structures are visible in the jaw?,B,B,B,True,1
+100,016783.jpg,Patho,How many teeth show periapical lesions in this panoramic X-ray?,B,A,A,False,0
+101,016790.jpg,"Teeth,HisT",Which tooth has both a crown restoration and root canal treatment?,D,D,D,True,1
+102,016790.jpg,"Teeth,Patho",Which of the following is a tooth with suspicious caries?,B,B,B,True,1
+103,016790.jpg,"Teeth,HisT",Which tooth does have a filling?,C,D,D,False,1
+104,016790.jpg,Teeth,Which tooth is erupted among the wisdom teeth?,C,D,D,False,1
+106,016792.jpg,"Teeth,Patho",Which tooth is suspicious for caries and deep caries?,A,B,B,False,1
+107,016792.jpg,"Teeth,Patho",Which tooth shows signs of a periapical granuloma?,B,C,C,False,1
+108,016792.jpg,"Teeth,HisT",Which tooth has signs of both a filling and root canal treatment?,A,A,"Based on the panoramic radiograph:
+
+* Tooth #47 (lower right second molar, located on the left side of the image) has a radiopaque filling in the crown and radiopaque obturation material filling the root canals.
+* Tooth #37 (lower left second molar, located on the right side of the image) has radiopaque filling material in the root canals, but the coronal portion shows a large radiolucent area (cavity/loss of structure) rather than a complete filling.
+
+Therefore, the tooth clearly showing signs of both a filling and root canal treatment is #47.
+
+A",True,1
+109,016792.jpg,"HisT,Jaw",Which of the following is a visible structure in the imaging?,D,D,D,True,1
+110,016792.jpg,Jaw,"Can you identify the structure within the bounding box [1377, 36, 1784, 460]?",C,A,A,False,1
+111,016807.jpg,Jaw,Is there apparent bone loss in the jaw?,D,D,D,True,1
+112,016807.jpg,"Teeth,HisT",Which tooth site has a dental implant present?,B,B,B,True,1
+115,016807.jpg,"Teeth,HisT",Which tooth has both a crown and root canal treatment?,A,A,A,True,1
+117,016808.jpg,"HisT,Jaw",Which structures are visible in the imaging?,C,C,C,True,1
+118,016808.jpg,HisT,Which of the following historical interventions is NOT detected?,C,A,A,False,0
+119,016808.jpg,Jaw,What is observed regarding the bone architecture?,B,D,D,False,1
+120,016808.jpg,"Teeth,SumRec",What is the priority concern for tooth 38?,A,B,B,False,1
+121,016821.jpg,"Teeth,HisT",Which tooth has an implant?,A,B,B,False,1
+122,016821.jpg,Teeth,Which tooth is erupted as a wisdom tooth?,A,A,A,True,1
+123,016821.jpg,"Teeth,HisT",How many teeth have signs of crowns?,C,C,C,True,1
+124,016821.jpg,"Teeth,Patho",Which tooth has signs of a periapical granuloma?,A,A,A,True,1
+126,016823.jpg,"Teeth,Patho",Which tooth is suspected to have an impacted wisdom tooth?,A,A,A,True,1
+127,016823.jpg,"Teeth,HisT",How many teeth are observed with crowns?,C,C,C,True,1
+128,016823.jpg,"Teeth,SumRec",Which tooth requires endodontic evaluation?,D,B,B,False,1
+129,016823.jpg,"Patho,SumRec",What is recommended for interproximal caries detection?,B,B,B,True,1
+130,016823.jpg,"HisT,Jaw",Which structures are visible in the radiograph?,B,B,B,True,1
+131,016825.jpg,"Teeth,Jaw",In which jaw are missing teeth regions detected?,C,C,C,True,1
+132,016825.jpg,Teeth,Which wisdom tooth is erupted according to the report?,C,C,"Based on the panoramic radiograph:
+
+* Tooth #18 (upper right third molar/wisdom tooth) is present and fully erupted.
+* Tooth #28 (upper left third molar) is missing/absent.
+* Tooth #38 (lower left third molar) is mesioangularly impacted.
+* Tooth #48 (lower right third molar) is mesioangularly impacted.
+
+Therefore, the only erupted wisdom tooth is #18.
+
+**Correct Answer:** **C**",True,1
+133,016825.jpg,"Teeth,Patho",Which tooth exhibits a periapical granuloma?,A,D,D,False,1
+134,016825.jpg,Jaw,In which jaw is bone loss observed?,D,C,C,False,1
+135,016825.jpg,"Teeth,Patho",Which tooth is suspected to have deep caries?,C,C,C,True,1
+136,016826.jpg,"Teeth,Patho",Which tooth shows signs of a periapical abscess?,B,D,D,False,1
+137,016826.jpg,"Teeth,HisT",Which tooth has a crown and root canal treatment?,D,D,D,True,1
+138,016826.jpg,Teeth,Which tooth is impacted?,A,A,A,True,1
+139,016826.jpg,Jaw,What is observed in the jawbone?,C,C,C,True,1
+140,016826.jpg,Teeth,"Can you identify the object within the bounding box [1749, 638, 1885, 827]?",C,C,C,True,1
+141,016829.jpg,"Teeth,HisT",Which tooth has a filling and root canal treatment?,B,C,"Based on the dental notation system used in the provided examples (Universal Numbering System), let's identify the teeth with root canal treatment and fillings:
+
+* Looking at the lower right quadrant (on the left side of the radiograph):
+  * **Tooth #28** is the lower right second premolar (or **Tooth #45** in the FDI two-digit notation system commonly used internationally). 
+  * This tooth shows a clear radiopaque root canal filling material extending down the root canal, as well as an overlying coronal restoration (filling/crown).
+
+Therefore, corresponding to FDI tooth #45:
+
+**C**",False,1
+142,016829.jpg,"Teeth,Patho",Which tooth has a periapical lesion (likely abscess)?,A,B,B,False,1
+143,016829.jpg,"HisT,Jaw",Is there any apparent bone loss visible in the radiograph?,C,B,B,False,1
+144,016829.jpg,"Teeth,HisT",Which tooth has both a crown and root canal treatment?,C,B,B,False,1
+145,016829.jpg,"Teeth,Patho",Which tooth exhibits a periapical lesion?,C,D,D,False,1
+146,016836.jpg,Teeth,Which of the following is TRUE regarding the wisdom teeth?,D,D,D,True,1
+147,016836.jpg,"HisT,Jaw",Which structure is visible bilaterally in the maxilla?,A,D,D,False,1
+148,016836.jpg,Teeth,What procedure has been done on tooth 46?,C,C,C,True,1
+149,016836.jpg,Jaw,What is observed in the upper jaw bone architecture?,B,C,C,False,1
+150,016836.jpg,Teeth,How many teeth are visualized in the radiograph?,C,C,C,True,1
+151,016839.jpg,"Teeth,HisT",Which of the following tooth site presents an implant?,B,D,D,False,1
+152,016839.jpg,Teeth,How many teeth are visualized in the panoramic radiograph?,A,B,"To determine the total number of teeth (including roots/impacted teeth and implant crowns) visualized in the panoramic radiograph:
+
+1. **Maxillary arch (upper jaw - from left to right on the image, which corresponds to the patient's right to left):**
+   - Maxillary right third molar (impacted/erupting horizontally): 1
+   - Maxillary right first/second molars and premolars (including implant crown): 6 teeth/implants
+   - Maxillary anterior teeth (canines and incisors with prosthetic crowns): 6 teeth
+   - Maxillary left premolars and molars (including the partially erupted/impacted upper left wisdom tooth): 4 teeth
+   - *Total Maxillary:* 17 structures/teeth
+
+2. **Mandibular arch (lower jaw - from left to right on the image):**
+   - Mandibular right molars (partially erupted/impacted lower right wisdom tooth and adjacent shifted molar): 2 teeth
+   - Mandibular right implant crown/tooth: 1
+   - Mandibular anterior teeth and premolars (with prosthetic restorations): 7 teeth
+   - Mandibular left molar region: 1 horizontally impacted lower left wisdom tooth
+   - *Total Mandibular:* 11 structures/teeth
+
+Adding these together gives approximately **28** distinct visible natural teeth (including fully impacted, partially erupted, and crowned teeth, excluding the separate dental implant fixtures themselves). 
+
+**Correct Answer:** **B**",False,1
+153,016839.jpg,"Teeth,HisT",Which tooth has a crown restoration?,A,B,B,False,1
+154,016839.jpg,"Teeth,Patho",Which of the following teeth is suspected to have caries?,D,C,C,False,1
+155,016839.jpg,"HisT,Jaw",Which of the following structures are visible in the imaging?,D,D,D,True,1
+156,016855.jpg,Jaw,Where is the evidence of bone loss observed?,A,A,A,True,1
+157,016855.jpg,"Teeth,HisT",What type of intervention is evident at tooth 26?,B,B,B,True,1
+158,016855.jpg,Teeth,Which tooth is impacted?,A,A,A,True,1
+159,016855.jpg,"Teeth,Patho",What is the pathological finding at tooth 26?,A,D,D,False,1
+160,016855.jpg,Teeth,How many wisdom teeth are erupted according to the report?,B,D,D,False,1
+161,016874.jpg,Teeth,How many wisdom teeth are erupted according to the report?,D,C,C,False,1
+163,016874.jpg,"Teeth,HisT",Which tooth has undergone root canal treatment?,A,A,A,True,1
+164,016874.jpg,Jaw,What is observed in the upper jawbone?,D,D,D,True,1

@@ -1,0 +1,24 @@
+survey_order,item_id,image_name,bucket,key_stance,gpt_stance,gem_stance,n_bone_q,gt_count,reference_answers
+1,bl01,018278.jpg,DISAGREE,none,loss,loss,1,32,No apparent bone loss
+2,bl02,017137.jpg,DISAGREE,none,loss,loss,1,31,No apparent bone loss is observed in the jaw.
+3,bl03,016769.jpg,KEY_POS,loss,loss,loss,1,28,The upper jaw is suspicious for bone loss.
+4,bl04,016975.jpg,DISAGREE,none,loss,loss,1,32,No apparent bone loss
+5,bl05,018010.jpg,DISAGREE,none,loss,loss,1,31,There is no apparent bone loss in the jaw.
+6,bl06,017215.jpg,DISAGREE,none,loss,loss,1,32,There is no apparent bone loss in the image.
+7,bl07,016839.jpg,DISAGREE,none,loss,loss,1,29,No apparent bone loss is visible in the image.
+8,bl08,016910.jpg,KEY_POS,loss,loss,loss,1,23,Monitor the suspicious bone loss in the upper and lower jaws.
+9,bl09,016693.jpg,DISAGREE,none,loss,loss,1,31,"There is no apparent bone loss, with bilateral mandibular canals and maxillary sinuses visible."
+10,bl10,017840.jpg,DISAGREE,none,loss,loss,1,30,No apparent Bone loss is detected.
+11,bl11,016640.jpg,COUNT_TEST,n/a,n/a,n/a,0,31,
+12,bl12,016920.jpg,AGREE_NORM,none,none,none,1,31,The imaging features signs of bilateral mandibular canals and bilateral maxillary sinuses.
+13,bl13,016955.jpg,KEY_POS,loss,loss,loss,1,29,Apparent bone loss is observed in the upper and lower jaws.
+14,bl14,018254.jpg,AGREE_NORM,none,none,none,1,32,"Bilateral mandibular canals are visible, and the maxillary sinuses are partially visible."
+15,bl15,017112.jpg,DISAGREE,none,loss,loss,1,32,No apparent bone loss is observed in the image.
+16,bl16,017148.jpg,COUNT_TEST,n/a,n/a,n/a,0,30,
+17,bl17,017336.jpg,AGREE_NORM,none,none,none,1,11,Bilateral mandibular canals and maxillary sinus are visible.
+18,bl18,016790.jpg,DISAGREE,none,loss,loss,1,31,No apparent bone loss in the image.
+19,bl19,016657.jpg,DISAGREE,none,loss,loss,1,32,No apparent bone loss is observed in the image.
+20,bl20,016655.jpg,KEY_POS,loss,none,none,1,32,No obvious bone loss.
+21,bl21,016726.jpg,DISAGREE,none,loss,loss,1,30,No apparent bone loss is observed in the image.
+22,bl22,016650.jpg,KEY_POS,loss,loss,loss,1,32,Mild bone loss is indicated. Bilateral mandibular canals are visible.
+23,bl23,018174.jpg,COUNT_TEST,n/a,n/a,n/a,0,30,

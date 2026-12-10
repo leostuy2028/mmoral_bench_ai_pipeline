@@ -1,0 +1,5 @@
+# The large LFS files are stored once, in the dental repo's LFS storage.
+# dental_simple only keeps pointers to them, so GitHub doesn't hold a second copy.
+# If dental is ever deleted, copy these files into this repo's own LFS first.
+[lfs]
+	url = https://github.com/leostuy2028/dental.git/info/lfs

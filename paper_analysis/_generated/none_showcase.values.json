@@ -1,0 +1,15 @@
+{
+  "n": 32,
+  "benchmark_pipeline_pct": 25.0,
+  "perfect_parser_pct": 28.1,
+  "coax_pct": 53.1,
+  "parser_effect_pts": 3.1,
+  "prompt_effect_pts": 25.0,
+  "total_pts": 28.1,
+  "_generator": "paper_analysis/none_showcase.py",
+  "_source_csv": [
+    "results/closed_ended/gpt-4o-2024-11-20__faithful-direct-k0__whole__n491.csv",
+    "results/closed_ended/gpt-4o-2024-11-20__coax-direct-k0__whole__n491.csv"
+  ],
+  "_generated_utc": "2026-07-06T02:44:42+00:00"
+}

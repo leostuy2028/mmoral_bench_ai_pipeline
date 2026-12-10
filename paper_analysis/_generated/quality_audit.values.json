@@ -1,0 +1,30 @@
+{
+  "reviewed": 424,
+  "in_manifest": 863,
+  "submissions": 2,
+  "counts": {
+    "correct": 258,
+    "incorrect": 162,
+    "unsure": 4
+  },
+  "share_pct": {
+    "correct": 60.8,
+    "incorrect": 38.2,
+    "unsure": 0.9
+  },
+  "by_task": {
+    "closed": {
+      "correct": 75,
+      "incorrect": 135,
+      "unsure": 2
+    },
+    "open": {
+      "correct": 183,
+      "incorrect": 27,
+      "unsure": 2
+    }
+  },
+  "comments": 28,
+  "_generator": "paper_analysis/quality_audit.py",
+  "_generated_utc": "2026-08-23T20:07:14+00:00"
+}

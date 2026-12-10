@@ -1,0 +1,6 @@
+google-genai
+anthropic
+pandas
+pyarrow
+pillow
+python-dotenv
